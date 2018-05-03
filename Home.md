@@ -11,4 +11,6 @@ Welcome to the CUSTL wiki!
 
 * 项目代码风格保持与其他文件一致，原则可参考[Google Code Style](http://zh-google-styleguide.readthedocs.io/en/latest/google-cpp-styleguide/contents/)，尤其请先阅读第11部分“结束语”，不要抬杠说“我们不是2空格替换tab这和Google爸爸说得不一样”。
 
+* push到github前请先本地合并，commit请不要使用无意义的语句，最好简述更改内容。
+
 更多wiki请将目光移至本页面的page，里面有诸如Github开发流程一类的内容。
